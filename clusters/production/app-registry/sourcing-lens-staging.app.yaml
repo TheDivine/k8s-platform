@@ -1,6 +1,6 @@
 app:
   name: sourcing-lens-staging
-  repoURL: https://github.com/TheDivine/sourcing-lens.git
+  repoURL: ssh://git@github.com/TheDivine/sourcing-lens.git
   revision: staging-deploy
   path: manifests
   namespace: sourcing-lens-staging
