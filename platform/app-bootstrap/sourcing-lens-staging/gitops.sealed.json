@@ -1,0 +1,24 @@
+{
+  "kind": "SealedSecret",
+  "apiVersion": "bitnami.com/v1alpha1",
+  "metadata": {
+    "name": "sourcing-lens-gitops",
+    "namespace": "argocd"
+  },
+  "spec": {
+    "template": {
+      "metadata": {
+        "name": "sourcing-lens-gitops",
+        "namespace": "argocd",
+        "labels": {
+          "argocd.argoproj.io/secret-type": "repository"
+        }
+      }
+    },
+    "encryptedData": {
+      "sshPrivateKey": "AgCWYjrIHYqLtYFzzrE3/6NKDhDpy78oGMEe4OnBANYQXANUacZnnDpeoMqhMm2XwxCxaWWOulE0ixUXiX7LTTR5CgSMrW1q+jPRHftFc9x2C7muJCQA0uw7TbC3AVF0Cgk/5XR42It3hlTHSGF82o2hXRNuXSdgveM5ZZy9BjbwS1FtU5OkR0w6DfcACM7ligKycJynzmWVfyEgbGO78kClUBul4lwTuqZuU0luQ9P2d531As4bZ8KLqQJdWPUJFP+nRiqtsiMaVMAgpUL0KIMvSkL4NFj+mU9e4J/iY+PdVC+2iN4db7XmSFVwLWTz8/c2f5m24i19o9nA+jywslrR0NtnTfIoW5POy+PHMjG7QZxiuXAue1b0pwBp1aQZ+ISeuiu8f+sBLOO2/JZieNuip3kiLyQphIM/lPiYRGHkeKtz55aPeMwr/PeuB7jN/JWkdXBpA0wITSs+15MAftPItwKdNWf0XwF6VjGTtCm/epe6j5PGzG7/mi1GHBNb93a+rGJ5ejxW4wwUchUE638Zqy90lqx+X4yzuu75oxTAHRbk34/G1AGQKYTNQUfeBhFjX0UmXqIS0BiVlbpHn5Mwro5fMpt4kDvGedWO97V6ec7+MFESH0z+EmP7RngHANAcqKZMQom0lPhmwvq/6Yz1CsM2vQZWAtfmXPga1D/gBBV2+51iHrasI8rDu4dsgWkr5kzX/vDAXlSalwRegh2qficdink8VymbdgVH/BtHvJhfZP49hohMV4knEXdt+t+PmT8nZhrWiiNnME2EV0C2Thh51R9zlUT+bxzRHS6qF+tWWdSYplfmxm2GtG5HoyQU0g4xbraz2AEPOOqnED6nyf3PoTZs2yk/9p+ewU9Q7P8ViapnEP1CB++cr+IdlpxLUcvUmqgvur3koyZmtfJNGbIvAQu8X8ln8mNKU/3Nz37dabezfHkV1E9IRPUJMg7PIUNxDHs1/oFTx5NxddAX4sTft9OWYqVV2uDI4MDI1a4u9rZyv6Lq4LYds+lxugA4i/MVKjPI8NH5Z/+mItpPKO88k2YNwTXe0elTRPjL8t0Drerx6+3Id7EgOGLWW31CGRRxQBZhOLFrHVOiNSpBzhWAjw9HdYIPLHT82c7+Ei29wZgrpQ0VfE58mqEr4EP5CymqDoaJhyKas+gzpTmSAvs8BdCgQXmearChg1ifKB/0T9Tr1LML/xHKvgLW+0QaflOrbnEGD4bM2EudtJMjKXhUAF0pt2Fdplt4+axWggj0LRqMXJy0e88ajZiaBVo=",
+      "type": "AgA4ccqZojmnQShBo5mxHrgFH8iIDr+PyBf4UATcX9VUTE19v/99c71v2jb4RQSBcWJovmczR1aMiWZoA+L2IWd9XBQxPnIQaDIawO/dlSUMFZZhz7YLGRSCuEeyxii8PyGnp/Vp/2mTvhesH04l9ZBXA5qoZ7D9j9M5A5IqopBF++m6WEj0K9paVwX2wPZMOwtL34Es1Abi41BkTGMF7su2hCMqNXZeXGH1mAKCjqgn9o5aHqNucD+6nC/3d3oMxmscRvLODfV83EO2CTZoITwibNhM3uDFN5O/hlTVl9fUrGWXiaJ2CtOHDlGuDw4ki6t+xJgTczqiPbDqnnz4zYJnGtuZLBJUU2CGiAsnMBDGsVyaM96QZ3q2pc38r9QmxmpebC8IBTm4OvR1R88UJ5ikrSZFqIse5PLUgYk7Kfg+aOjYdpK7c3U+I5gUCUCh2vhDtRszUCsqSLRYlj81nzh5jMAvGEMiRvrKmGQD9pauc0fR8S3XnBkLrWRNsDsK+Hwu6dBn5Bp5hGB1uetxyzpo2f6eVItWGxXmnl6Rpnjz3sgj19PtU/XEXDo3Tx+iZQVEwUUhoeFXlNKNEn799/QajAUxjBVM3JbGOwErcAfy6rOX0+vreaTOUMjMlMVHS8yLaLEim3JZH51xXrFoDZMSAK3hE+NE9e+ysXxTGHHNRZTOcWYBbwgAs8tiL7zz/3S6GH8=",
+      "url": "AgBGAi9TpFAJo8xSQHjDPcyx//RbRZc98Kzz4ih2ShPzwKU0NlHhmiEXOB5vbIqNfxUM1Pqqi9WkEm6pAaGJ50w/KN3WRZ922Eqk2gbL422xh9u5u7AD0wMeFft9bHT969ISu+iWmLTQ10YshdFFNndDWe5A8HouurDQCPwHcLOQwotwol3KSMGr0spS7r+l9q29Xmy2BtRYWA2jhxVxIToesMFej7cWzkSy6QIZ3c30NoxNnX+2xIYJV7OhJoae2HwhTXym5UgKTe1Fhh9l45d/ZU6kjuSSZtrCtDj1WghnXcu6wEv7wGKkp8lK0VbVzlFYQwX24gRU055dN2Qp4kKtgtcxh862nOtEUnQEJXU9dJiuiW6eJlGCUWnG/h6aazMc9yjx/cG3g3WXhXjQCPXsoTcC+SpuChKUiZ6WhGh9R4gaEpt9xybVJUKTfuH5T+SCL5aTOqRxMRNm79B2BZ9nBsoNMxShebs1Sv8MjBFDFz3eUJJNWKOVqbUC9St+vTPluhQrYp/fBRb1Vj5cGXXv/O/skDDnkBs0HthLhxKhQXp3hQCR6d6ABJ/Sm56J8lxNPS0ou+/cWGkixsP2kYPzPDbo5miSWyuYI8qCIJhhhNoOwuqUvcPd03oo3o/0UVG02Zk186Vj8WwGRyy89gyJGAle8rSA1PNdIJzknq9i7unYM0q7AOpDWrDl2n+x3mu2PFWfzOhVqXzzIEEdTQLwoPt3cB6lp5b6oFtBncjrZ+GJlJ3WZQPTHjS7G+KxTkQ="
+    }
+  }
+}

@@ -17,3 +17,4 @@ resources:
   - processlayer-registry-credentials.yaml
   - processlayer-applications.yaml
   - df-enquiry-smtp.yaml
+  - sourcing-lens-staging-bootstrap.yaml
